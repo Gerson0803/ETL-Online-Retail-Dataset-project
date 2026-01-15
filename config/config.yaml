@@ -1,0 +1,29 @@
+# En este archivo definirás la configuración del proyecto ETL.
+# Incluye rutas de archivos (como la ubicación del dataset en 'Data/'), parámetros de conexión a bases de datos, configuraciones de logging, y otros ajustes necesarios para el proceso.
+# Usa formato YAML para estructurar las configuraciones de manera legible.
+#Path Data
+data:
+ raw_excel: "Data/Online Retail.xlsx"
+ cleaned_csv: "Data/Online Retail.csv"
+
+cleaning: 
+  drop_na_threshold: 0.5 # Porcentaje mínimo de datos no nulos para conservar columnas 
+  date_column: "InvoiceDate" 
+  customer_id_column: "CustomerID"
+
+columns: 
+  id: "InvoiceNo" 
+  stockCode: "StockCode"
+  description: "Description" 
+  quantity: "Quantity" 
+  invoiceDate: "InvoiceDate"
+  unitPrice: "UnitPrice" 
+  CustomerID: "CustomerID"
+  country: "Country"
+logging: 
+  log_file: "logs/etl.log" 
+  level: "INFO"
+
+output: 
+  final_dataset: "Data/Online_Retail_Cleaned.csv"
+

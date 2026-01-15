@@ -1,0 +1,30 @@
+# En este archivo especificarás qué archivos y carpetas deben ser ignorados por Git.
+# Incluye elementos como __pycache__/, archivos .pyc, la carpeta logs/, data/ si contiene datos sensibles, y otros archivos temporales o de entorno.
+# Esto ayuda a mantener el repositorio limpio y seguro.
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache
+.pytest_cache
+.hypothesis
+data/
+logs/
+.vscode/
+.idea/
